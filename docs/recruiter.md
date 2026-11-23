@@ -5,7 +5,7 @@
 [**Public portfolio landing page**](index.html) · [GitHub profile](../README.md) · [Project portfolio](portfolio.md) · [Project status](project-status.md) · [Application-ready descriptions](application-kit.md)
 
 
-**[Portfolio quality verification report](portfolio-quality-report.md)** — automated browser, mobile layout, interaction, broken-link and accessibility smoke-check coverage. **Dated verification (October 20, 2026):** [browser workflow passed](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/39378519609) and [GitHub Pages deployment passed](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/39378519251) for commit `10360381`. These checks cover the public portfolio, not production readiness; consult [current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer commits.
+**[Portfolio quality verification report](portfolio-quality-report.md)** — automated browser, mobile layout, interaction, broken-link and accessibility smoke-check coverage. The dated verified checkpoint below is the latest independently checked result; [current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions) remains the source for newer runs.
 
 ## 60-second evidence-first review
 
@@ -18,7 +18,7 @@
 
 [What is demo-ready and what remains unverified](demo-readiness.md) · [90-second recording script (video not yet produced)](90-second-walkthrough.md)
 
-**Latest confirmed public site verification (checked November 16, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/42645557828) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/42645555222) on **November 9, 2026**, commit `855dd67c`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes; manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
+**Latest confirmed public site verification (checked November 23, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/43900184333) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/43900182552) on **November 16, 2026**, commit `5ca23d8e`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes; manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
 
 ## Choose a recruiter experience
 
