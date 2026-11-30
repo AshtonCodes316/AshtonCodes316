@@ -11,14 +11,14 @@
 
 **Best fit:** Early-career AI implementation, automation/solutions support, technical customer success, and technical operations. My customer-facing business operations background complements public Python workflow examples; these are **career targets, not prior engineering job titles**.
 
-1. **Try a workflow:** [Control Room approval/rejection simulation](control-room/) — fictional browser-only experience, no real AI worker.
+1. **Try a workflow:** [Control Room approval/rejection simulation](https://ashtoncodes316.github.io/AshtonCodes316/control-room/) — fictional browser-only experience, no real AI worker.
 2. **Inspect working code:** [Governance example](../examples/mk-governance/README.md) and [its CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/public-proof.yml) — ten public test methods, not the private MK runtime.
 3. **See implementation thinking:** [Onboarding simulator case study](implementation-simulator-case-study.md), [runnable source](../examples/implementation-simulator/README.md), and [its CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/implementation-simulator.yml) — fictional scenarios, no customer deployment.
 4. **Understand engineering judgment:** [Local AI qualification case study](ai-implementation-case-study.md) — a private, self-reported integration checkpoint where code-review quality failed despite passing technical tests.
 
 [What is demo-ready and what remains unverified](demo-readiness.md) · [90-second recording script (video not yet produced)](90-second-walkthrough.md)
 
-**Latest confirmed public site verification (checked November 23, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/43900184333) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/43900182552) on **November 16, 2026**, commit `5ca23d8e`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes; manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
+**Latest confirmed public site verification (checked November 30, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212848669) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212847746) on **November 23, 2026**, commit `acc16655`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes; manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
 
 ## Choose a recruiter experience
 
