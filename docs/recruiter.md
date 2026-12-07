@@ -2,7 +2,7 @@
 
 **AI implementation · workflow automation · technical solutions · technical customer success**
 
-[**Public portfolio landing page**](index.html) · [GitHub profile](../README.md) · [Project portfolio](portfolio.md) · [Project status](project-status.md) · [Application-ready descriptions](application-kit.md)
+[**Public portfolio landing page**](https://ashtoncodes316.github.io/AshtonCodes316/) · [GitHub profile](../README.md) · [Project portfolio](portfolio.md) · [Project status](project-status.md) · [Application-ready descriptions](application-kit.md)
 
 
 **[Portfolio quality verification report](portfolio-quality-report.md)** — automated browser, mobile layout, interaction, broken-link and accessibility smoke-check coverage. The dated verified checkpoint below is the latest independently checked result; [current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions) remains the source for newer runs.
@@ -18,7 +18,7 @@
 
 [What is demo-ready and what remains unverified](demo-readiness.md) · [90-second recording script (video not yet produced)](90-second-walkthrough.md)
 
-**Latest confirmed public site verification (checked November 30, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212848669) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212847746) on **November 23, 2026**, commit `acc16655`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes; manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
+**Latest confirmed paired browser and deployment checkpoint (checked November 30, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212848669) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212847746) on **November 23, 2026**, commit `acc16655`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes. **December 7 review:** the [November 30 browser workflow](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/46450336032) passed on commit `70c850ae`; the matching Pages deployment was not independently confirmed in this review. Manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
 
 ## Choose a recruiter experience
 
@@ -40,7 +40,7 @@ These pages reuse existing portfolio demonstrations and do not claim customer de
 
 ## Contact and application materials
 
-[**One-page recruiter profile**](recruiter-one-pager.html) · [**LinkedIn and outreach kit**](career-outreach-kit.md) · [**Interactive Control Room**](control-room/) · [LinkedIn profile](https://www.linkedin.com/in/ashton-simmons-406793393/)
+[**One-page recruiter profile**](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-one-pager.html) · [**LinkedIn and outreach kit**](career-outreach-kit.md) · [**Interactive Control Room**](https://ashtoncodes316.github.io/AshtonCodes316/control-room/) · [LinkedIn profile](https://www.linkedin.com/in/ashton-simmons-406793393/)
 
 **Featured case study:** [AI implementation — local model integration, qualification tests, and the quality decision](ai-implementation-case-study.md). Includes a 60-second walkthrough for hiring teams.
 
