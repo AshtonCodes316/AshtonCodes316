@@ -1,7 +1,9 @@
 # Portfolio Quality Report — automated verification scope
 
-**Reviewed:** November 2, 2026  
-**Most recent verified pre-review public CI checkpoint:** [Browser/screenshots/axe accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346362393) and [GitHub Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346363236) on **October 26, 2026**, commit `d3b87529`. This is a dated checkpoint, not a claim that subsequent commits have passed; check [current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions). The Python browser runner enumerates **16 pages** at desktop and mobile viewport sizes. **Manual contrast/ARIA review, physical-device testing, screen-reader assessment, and independent live-site comparison remain outstanding.** The browser workflow checks the checked-out local site and does not independently prove every simulated scenario or private-project capability.
+**Reviewed:** December 14, 2026  
+**Historical paired browser and deployment checkpoint:** [Browser/screenshots/axe accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346362393) and [GitHub Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346363236) on **October 26, 2026**, commit `d3b87529`. This is a dated checkpoint, not a claim that subsequent commits have passed; check [current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions). The Python browser runner enumerates **16 pages** at desktop and mobile viewport sizes. **Manual contrast/ARIA review, physical-device testing, screen-reader assessment, and independent live-site comparison remain outstanding.** The browser workflow checks the checked-out local site and does not independently prove every simulated scenario or private-project capability.
+
+**Newer browser-only checkpoint:** [December 7 browser workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/47855797903), commit `c0cc9f11`. The matching Pages deployment was not confirmed in the December 14 review. No new manual accessibility or live-site checks are implied.
 
 ## What the existing browser suite checks
 
