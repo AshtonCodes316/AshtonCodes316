@@ -1,18 +1,24 @@
 # Demonstration readiness — public evidence versus next proof
 
-**Reviewed November 2, 2026.** This is a documentation inventory, not a new execution of the private projects. Public CI results below are dated and must be checked at the linked commit; the private project statements remain self-reported unless separately reproduced.
+**Reviewed December 28, 2026.** This is a public demo readiness inventory with a focused live-browser rehearsal, not a new execution of the private projects. Public CI results below are dated and must be checked at the linked commit; the private project statements remain self-reported unless separately reproduced.
+
+## Flagship rehearsal — observed December 28, 2026
+
+On the [published Control Room](https://ashtoncodes316.github.io/AshtonCodes316/control-room/), the default customer onboarding scenario reached **AWAITING HUMAN DECISION** with Continue simulation disabled. Rejecting the proposed action and continuing twice produced **STOPPED — SIMULATED REJECTION**, with seven visible audit events including HUMAN_DECISION, EVIDENCE, and RESULT. The Download simulation JSON button was enabled; the file itself was not downloaded or inspected in this check. This was one live desktop browser scenario, not exhaustive interaction, accessibility, or private-runtime verification.
+
+**Recommended recruiter route:** [Control Room](https://ashtoncodes316.github.io/AshtonCodes316/control-room/) → [Public Proof Lab](public-proof-lab.md) → [one-page profile](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-one-pager.html).
 
 ## Ready to show a recruiter now
 
 | Public example | What can be inspected | Evidence and limits |
 |---|---|---|
-| [Guided portfolio demo](guided-demo/) | Six-chapter interactive browser presentation | [Portfolio browser CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/portfolio-screenshots.yml) checks pages at desktop/mobile widths. **Not a recorded video or live AI worker.** |
-| [Control Room](control-room/) | Simulated human approval/rejection and evidence export | Static, deterministic browser scenario using fictional data; **not private MK or an authenticated production approval system**. |
+| [Guided portfolio demo](https://ashtoncodes316.github.io/AshtonCodes316/guided-demo/) | Six-chapter interactive browser presentation | [Portfolio browser CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/portfolio-screenshots.yml) checks pages at desktop/mobile widths. **Not a recorded video or live AI worker.** |
+| [Control Room](https://ashtoncodes316.github.io/AshtonCodes316/control-room/) | Simulated human approval/rejection and evidence export | Static, deterministic browser scenario using fictional data; **not private MK or an authenticated production approval system**. |
 | [Governance proof example](../examples/mk-governance/README.md) | Standalone Python code and ten test methods | [Public governance CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/public-proof.yml); **not the private MK runtime**. |
 | [Customer implementation simulator](../examples/implementation-simulator/README.md) | Runnable fictional onboarding scenarios and tests | [Simulator CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/implementation-simulator.yml); **no actual customer, CRM integration, or business outcome**. |
-| [Automation Lab](automation-lab/), [Workflow Studio](workflow-studio/), [Implementation Dashboard](implementation-dashboard/) | Browser-only workflow simulations | Automated browser CI checks page loading, JavaScript errors, overflow, and internal links. Founder-reported scenario walkthroughs are **not independently verified end-to-end**. |
+| [Automation Lab](https://ashtoncodes316.github.io/AshtonCodes316/automation-lab/), [Workflow Studio](https://ashtoncodes316.github.io/AshtonCodes316/workflow-studio/), [Implementation Dashboard](https://ashtoncodes316.github.io/AshtonCodes316/implementation-dashboard/) | Browser-only workflow simulations | Automated browser CI checks page loading, JavaScript errors, overflow, and internal links. Founder-reported scenario walkthroughs are **not independently verified end-to-end**. |
 
-**Latest independently checked public browser and Pages checkpoint before this review:** [browser PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346362393) and [Pages PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346363236), both October 26, 2026, commit `d3b87529`. New documentation commits need separate status verification. A green browser run is not a screen-reader audit, physical-phone test, or production security certification.
+**Historical independently checked public browser and Pages checkpoint (October 26):** [browser PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346362393) and [Pages PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/40346363236), both October 26, 2026, commit `d3b87529`. The [December 28 browser run](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/52335383233) passed on commit b126c6a8; matching Pages deployment was not confirmed. New documentation commits need separate status verification. A green browser run is not a screen-reader audit, physical-phone test, or production security certification.
 
 ## Private projects — what is still needed
 

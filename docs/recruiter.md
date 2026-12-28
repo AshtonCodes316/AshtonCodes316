@@ -2,23 +2,25 @@
 
 **AI implementation · workflow automation · technical solutions · technical customer success**
 
-[**Public portfolio landing page**](https://ashtoncodes316.github.io/AshtonCodes316/) · [GitHub profile](../README.md) · [Project portfolio](portfolio.md) · [Project status](project-status.md) · [Application-ready descriptions](application-kit.md)
-
-
-**[Portfolio quality verification report](portfolio-quality-report.md)** — automated browser, mobile layout, interaction, broken-link and accessibility smoke-check coverage. The dated verified checkpoint below is the latest independently checked result; [current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions) remains the source for newer runs.
+**Start here:** [Try the Control Room](https://ashtoncodes316.github.io/AshtonCodes316/control-room/) · [Inspect public engineering proof](public-proof-lab.md) · [One-page profile](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-one-pager.html)
 
 ## 60-second evidence-first review
 
-**Best fit:** Early-career AI implementation, automation/solutions support, technical customer success, and technical operations. My customer-facing business operations background complements public Python workflow examples; these are **career targets, not prior engineering job titles**.
+**Best fit:** Early-career AI implementation, AI orchestration, automation/solutions support, technical customer success, and technical operations. My customer-facing business operations background complements public Python workflow examples; these are career targets, not prior engineering job titles.
 
-1. **Try a workflow:** [Control Room approval/rejection simulation](https://ashtoncodes316.github.io/AshtonCodes316/control-room/) — fictional browser-only experience, no real AI worker.
-2. **Inspect working code:** [Governance example](../examples/mk-governance/README.md) and [its CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/public-proof.yml) — ten public test methods, not the private MK runtime.
-3. **See implementation thinking:** [Onboarding simulator case study](implementation-simulator-case-study.md), [runnable source](../examples/implementation-simulator/README.md), and [its CI](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/implementation-simulator.yml) — fictional scenarios, no customer deployment.
-4. **Understand engineering judgment:** [Local AI qualification case study](ai-implementation-case-study.md) — a private, self-reported integration checkpoint where code-review quality failed despite passing technical tests.
+1. **0–30 seconds — [Try a workflow](https://ashtoncodes316.github.io/AshtonCodes316/control-room/):** Use the default customer onboarding scenario. Select Start simulation, continue three times, reject the proposed action at the approval gate, then continue twice. The result should be STOPPED — SIMULATED REJECTION, with a decision in the audit trail. This is a fictional browser simulation, not a real AI worker.
+2. **30–50 seconds — [Inspect public code and tests](../examples/mk-governance/README.md):** See the standalone governance example and its [CI history](https://github.com/AshtonCodes316/AshtonCodes316/actions/workflows/public-proof.yml). It defines ten test methods and is not the private MK runtime. For customer implementation, see the [onboarding case study](implementation-simulator-case-study.md) and [runnable source](../examples/implementation-simulator/README.md).
+3. **50–60 seconds — [Review the one-page profile](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-one-pager.html)** and [connect on LinkedIn](https://www.linkedin.com/in/ashton-simmons-406793393/).
 
-[What is demo-ready and what remains unverified](demo-readiness.md) · [90-second recording script (video not yet produced)](90-second-walkthrough.md)
+[Guided interactive tour](https://ashtoncodes316.github.io/AshtonCodes316/guided-demo/) (not a video) · [Demo readiness and limitations](demo-readiness.md) · [90-second recording script](90-second-walkthrough.md) (recording pending) · [All case studies](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-case-studies.html)
 
-**Latest confirmed paired browser and deployment checkpoint (checked November 30, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212848669) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212847746) on **November 23, 2026**, commit `acc16655`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes. **December 7 review:** the [November 30 browser workflow](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/46450336032) passed on commit `70c850ae`; the matching Pages deployment was not independently confirmed in this review. **December 28 review:** the [December 14 browser workflow](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/49325977045) passed on commit `a38e7dec`; no matching Pages deployment was returned by the commit workflow lookup. Manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
+For deeper engineering judgment, read the [local AI qualification case study](ai-implementation-case-study.md): a private, self-reported checkpoint where code-review quality failed despite passing technical tests.
+
+## Verification scope
+
+[Portfolio quality report](portfolio-quality-report.md) · [Current Actions history](https://github.com/AshtonCodes316/AshtonCodes316/actions)
+
+**Latest confirmed paired browser and deployment checkpoint (checked November 30, 2026):** [Browser/accessibility workflow PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212848669) and [Pages deployment PASS](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/45212847746) on **November 23, 2026**, commit `acc16655`. These are dated checks, not a claim of live production readiness or independent verification of private-project results. See [current runs](https://github.com/AshtonCodes316/AshtonCodes316/actions) for newer changes. **December 7 review:** the [November 30 browser workflow](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/46450336032) passed on commit `70c850ae`; the matching Pages deployment was not independently confirmed in this review. **December 28 review:** the [December 14 browser workflow](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/49325977045) passed on commit `a38e7dec`; no matching Pages deployment was returned by the commit workflow lookup. **December 28 follow-up:** the [December 28 browser workflow](https://github.com/AshtonCodes316/AshtonCodes316/actions/runs/52335383233) passed on commit `b126c6a8`; a matching Pages deployment was not confirmed from the workflow lookup. Manual contrast/ARIA, screen-reader, and physical-device testing remain outstanding.
 
 ## Choose a recruiter experience
 

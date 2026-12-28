@@ -6,11 +6,9 @@
 
 **Human-governed workflows. Practical software. Evidence-first engineering.**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-18253b?style=for-the-badge&logo=githubpages&logoColor=white)](https://ashtoncodes316.github.io/AshtonCodes316/)
-[![Proof](https://img.shields.io/badge/ENGINEERING-VERIFIED_WORK-117e77?style=for-the-badge)](docs/public-proof-lab.md)
-[![Recruiter](https://img.shields.io/badge/RECRUITERS-START_HERE-5146a6?style=for-the-badge)](docs/recruiter.md)
-
-[**Verified browser + accessibility checks**](docs/portfolio-quality-report.md) &nbsp;·&nbsp; [**Interview and application kit**](docs/interview-conversion-kit.md) &nbsp;·&nbsp; [**Recruiter case studies**](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-case-studies.html) &nbsp;·&nbsp; [**Explore projects**](#-featured-projects) &nbsp;·&nbsp; [**Try interactive demos**](#-recruiter-ready-interactive-portfolio) &nbsp;·&nbsp; [**Review engineering proof**](docs/public-proof-lab.md) &nbsp;·&nbsp; [**Connect**](#-lets-connect)
+[![Try the demo](https://img.shields.io/badge/TRY_THE_DEMO-CONTROL_ROOM-117e77?style=for-the-badge)](https://ashtoncodes316.github.io/AshtonCodes316/control-room/)
+[![Engineering proof](https://img.shields.io/badge/ENGINEERING_PROOF-PUBLIC_CODE-18253b?style=for-the-badge)](docs/public-proof-lab.md)
+[![Recruiter profile](https://img.shields.io/badge/RECRUITER-ONE_PAGE_PROFILE-5146a6?style=for-the-badge)](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-one-pager.html)
 
 </div>
 
@@ -18,33 +16,31 @@
 
 ## 👋 About me
 
-I'm **Ashton Simmons**, a builder working across **AI orchestration, automation, developer tooling, financial software, and consumer applications**.
+I'm **Ashton Simmons**, a Computer Information Systems student combining customer-facing business operations experience with practical Python, workflow automation, and human-governed AI prototypes. I'm pursuing early-career remote opportunities in **AI implementation, AI orchestration, automation / solutions engineering, and technical customer success**.
 
-My projects explore a common question: **How do you turn a big idea into a system that's useful, understandable, testable, and safe to operate?**
+## 🎯 Recruiter fast track — start here
 
-I'm interested in remote opportunities in **AI implementation, workflow automation, solutions engineering, technical customer success, and early-career software development**.
-
-> **My philosophy:** Make the system ambitious. Make the claims precise. Make the results verifiable.
-
-## 🎯 Recruiter fast track — three hiring tracks
-
-**[▶ START THE GUIDED PORTFOLIO DEMO](https://ashtoncodes316.github.io/AshtonCodes316/guided-demo/)**
-
-| Track | Open |
+| Start with | What you will see |
 |---|---|
-| **A. AI Orchestration / Agentic Systems** | [Landing page](https://ashtoncodes316.github.io/AshtonCodes316/ai-orchestration/) |
-| **B. AI Automation / Solutions Engineering** | [Landing page](https://ashtoncodes316.github.io/AshtonCodes316/ai-automation/) |
-| **C. AI-Native Application Development** | [Landing page](https://ashtoncodes316.github.io/AshtonCodes316/ai-native-apps/) |
+| **[1. Try the Control Room](https://ashtoncodes316.github.io/AshtonCodes316/control-room/)** | A fictional approval workflow. Reject the proposed action and inspect the resulting audit trail. No live AI or external actions. |
+| **[2. Inspect the public Python proof](docs/public-proof-lab.md)** | Runnable governance example, test scope and CI links. Separate from private project code. |
+| **[3. Review my one-page profile](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-one-pager.html)** | Career fit, selected work, and contact details. [Connect on LinkedIn](https://www.linkedin.com/in/ashton-simmons-406793393/). |
 
-Prior tracks remain available: [AI Implementation](https://ashtoncodes316.github.io/AshtonCodes316/ai-implementation-careers/) · [Automation Operations](https://ashtoncodes316.github.io/AshtonCodes316/automation-operations/) · [Technical Customer Success](https://ashtoncodes316.github.io/AshtonCodes316/technical-customer-success/)
+[60-second recruiter guide](docs/recruiter.md) · [90-second recording script (video not yet produced)](docs/90-second-walkthrough.md)
 
-*The guided demo is an interactive browser presentation, not a recorded video or live AI worker.*
+**Want more depth?** [Guided interactive tour](https://ashtoncodes316.github.io/AshtonCodes316/guided-demo/) (browser presentation, not a video) · [Case studies](https://ashtoncodes316.github.io/AshtonCodes316/recruiter-case-studies.html) · [Portfolio website](https://ashtoncodes316.github.io/AshtonCodes316/)
 
-I am studying **Computer Information Systems** and bring hands-on **customer service, sales, and business operations** experience to AI-assisted workflow and product projects. I am pursuing U.S.-remote, early-career opportunities in **AI orchestration, automation/solutions engineering, AI-native application development, implementation, and technical customer success**.
+<details>
+<summary>Explore role-specific hiring tracks</summary>
 
-**[INTERACTIVE AI IMPLEMENTATION CASE STUDY →](https://ashtoncodes316.github.io/AshtonCodes316/ai-implementation/)** · [Detailed engineering notes](docs/ai-implementation-case-study.md)
+- [AI Orchestration / Agentic Systems](https://ashtoncodes316.github.io/AshtonCodes316/ai-orchestration/)
+- [AI Automation / Solutions Engineering](https://ashtoncodes316.github.io/AshtonCodes316/ai-automation/)
+- [AI-Native Application Development](https://ashtoncodes316.github.io/AshtonCodes316/ai-native-apps/)
+- [AI Implementation](https://ashtoncodes316.github.io/AshtonCodes316/ai-implementation-careers/) · [Automation Operations](https://ashtoncodes316.github.io/AshtonCodes316/automation-operations/) · [Technical Customer Success](https://ashtoncodes316.github.io/AshtonCodes316/technical-customer-success/)
 
-**See the evidence, not just the claims:** [60-second recruiter guide](docs/recruiter.md) · [Working browser demos](#-recruiter-ready-interactive-portfolio) · [Master Key technical case study](docs/master-key.md) · [Skills-to-job matrix](docs/technical-skills-career.md).
+[Interactive AI implementation case study](https://ashtoncodes316.github.io/AshtonCodes316/ai-implementation/) · [Detailed engineering notes](docs/ai-implementation-case-study.md) · [Skills-to-job matrix](docs/technical-skills-career.md) · [Interview and application kit](docs/interview-conversion-kit.md) · [Quality and accessibility verification scope](docs/portfolio-quality-report.md)
+
+</details>
 
 **Recent private-project milestone (self-reported, October 2026):** Master Key ran three bounded missions using a local Ollama/Qwen2.5-Coder 7B model. Its adapter passed 12 qualification scenarios and 613 targeted regression tests in the reported run, with Wallet Lock engaged and no paid API calls. **Important limitation:** code-review findings were mostly inaccurate; the adapter was uncommitted and not production-enrolled at that checkpoint, and no independent security audit occurred. This demonstrates a *local AI integration experiment*, not a reliable code-review service or an autonomous production workforce. [Full context](docs/master-key.md).
 
